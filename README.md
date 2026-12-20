@@ -4,11 +4,15 @@
 
 # SSB64Online
 
-**SSB64Online** is a PC port of **Super Smash Bros. (N64)** — both the **US** (NTSC-U v1.0) and **Japanese** (Nintendo All-Star! Dairantou Smash Brothers) releases — built on top of the [VetriTheRetri/ssb-decomp-re](https://github.com/vetritheretri/ssb-decomp-re) decompilation, using [libultraship](https://github.com/Kenix3/libultraship) for PC-native rendering / audio / input and [Torch](https://github.com/HarbourMasters/Torch) for extracting assets out of the ROM at build time.
+**SSB64Online** is a fork of [**BattleShip**](https://github.com/JRickey/BattleShip), a PC port of **Super Smash Bros. (N64)** — both the **US** (NTSC-U v1.0) and **Japanese** (Nintendo All-Star! Dairantou Smash Brothers) releases — built on top of the [VetriTheRetri/ssb-decomp-re](https://github.com/vetritheretri/ssb-decomp-re) decompilation, using [libultraship](https://github.com/Kenix3/libultraship) for PC-native rendering / audio / input and [Torch](https://github.com/HarbourMasters/Torch) for extracting assets out of the ROM at build time.
 
 Runs natively on macOS (Apple Silicon), Linux, Windows, and Android.
 
 Download the high resolution texture pack from [GhostlyDark](https://github.com/GhostlyDark) [here!](https://evilgames.eu/texture-packs/ssb-reloaded.htm#pc)
+
+## What SSB64Online has to offer compared to others
+
+**SSB64Online** adds online 1v1 and 4 player FFA Matchmaking implemented right into the games code so you can enjoy playing with friends or by yourself against other players online.
 
 ## No copyrighted assets are included in this repository
 
