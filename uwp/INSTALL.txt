@@ -1,0 +1,11 @@
+SSB64Online for Xbox Developer Mode (US ROM only)
+
+1. Install the signed MSIX bundle and its certificate through Xbox Device Portal.
+2. On a PC, run Prepare-SSB64Online-US.ps1 from the companion asset-tool archive.
+3. Copy the generated SSB64Online folder to the root of the Xbox USB drive.
+   The final path on Xbox must be E:\SSB64Online\SSB64Online.o2r.
+4. Launch SSB64Online. Press the Xbox View/Back button for the ImGui menu.
+
+Writable configuration and saves use the app's LocalState. Optional mods and
+ROM-derived CSS stage preview PNGs can be placed below E:\SSB64Online\mods and
+E:\SSB64Online\assets\css_icons respectively.
